@@ -1,0 +1,22 @@
+{
+  "$schema": "https://selia.earth/schema.json",
+  "style": "default",
+  "tailwind": {
+    "config": "tailwind.config.js",
+    "css": "resources/css/app.css",
+    "baseColor": "zinc"
+  },
+  "framework": "vite",
+  "tsx": true,
+  "resolvedPaths": {
+    "utils": "resources/js/lib/utils.ts",
+    "ui": "resources/js/Components/ui"
+  },
+  "aliases": {
+    "components": "@/Components",
+    "utils": "@/lib/utils",
+    "ui": "@/Components/ui",
+    "lib": "@/lib",
+    "hooks": "@/hooks"
+  }
+}
